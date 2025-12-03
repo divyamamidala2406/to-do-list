@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('images/Image.jpeg');
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* To-Do List box */
+.container {
+    background: #000000;            /* black box */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Heading text in white/orange on black */
+h1 {
+    text-align: center;
+    color: #ffffff;                 /* white text */
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Input and list styles adjusted for dark box */
+.input-box {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 25px 0 0 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Keep your existing button styles */
+button {
+    padding: 12px 20px;
+    background: #e27c07;
+    color: white;
+    border: none;
+    border-radius: 0 25px 25px 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #e35909;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #111111;            /* dark grey inside the box */
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+    border-left: 4px solid #74b9ff;
+}
+
+li:hover {
+    background: #222222;
+    transform: translateX(5px);
+}
+
+.task-text {
+    flex: 1;
+    font-size: 16px;
+    color: #ffffff;                 /* white text in tasks */
+}
+
+.remove-btn {
+    background: #e17055;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.remove-btn:hover {
+    background: #d63031;
+}
+
+.empty-message {
+    text-align: center;
+    color: #ffffff;
+    font-style: italic;
+    padding: 30px;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
